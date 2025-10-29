@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:osolutions_riverpod/home/presentation/notifier/dark_light_mode.dart';
-
 import 'core/helpers/app_theme.dart';
 import 'core/routes/app_routes.dart';
 import 'core/routes/routes.dart';
@@ -25,7 +24,7 @@ class TaskApp extends StatelessWidget {
           themeMode: isDark ? ThemeMode.dark:ThemeMode.light,
           debugShowCheckedModeBanner: false,
           onGenerateRoute: AppRoutes.onGenerateRoute,
-          initialRoute: Routes.allTask,
+          initialRoute: Routes.login,
         );
       },
     );

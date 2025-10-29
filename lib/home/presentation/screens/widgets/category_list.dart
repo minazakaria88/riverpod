@@ -60,7 +60,6 @@ class _CategoriesListWidgetState extends ConsumerState<CategoriesListWidget> {
               itemBuilder: (context, index) => InkWell(
                 onTap: () {
                   ref.read(categoryIdProvider.notifier).state = data[index].id!;
-                  // ref.read(taskProvider.notifier).refresh();
                 },
                 child: Container(
                   margin: EdgeInsets.all(5),
